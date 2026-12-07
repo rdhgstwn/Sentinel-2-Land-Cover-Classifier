@@ -1,0 +1,28 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Local environment & credentials
+.env
+.env.*
+*.json.bak
+
+# Local GIS & exported raster/vector test outputs
+*.tif
+*.tiff
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.gpkg
+*.geojson
+*.kml
+*.kmz
+*.zip
+
+# Temporary automation/browser artifacts
+.playwright-mcp/
